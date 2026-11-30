@@ -594,6 +594,6 @@ def test_delete_note_needs_confirmation(ctx, answers):
 
 | Роль | Учасник |
 |---|---|
-| Team Lead | _TBD_ |
-| Scrum Master | _TBD_ |
-| Developer | _TBD_ |
+| Team Lead | _Nataliia Shkarovska_ |
+| Scrum Master | _Inna Fursa_ |
+| Developer, QA | _Artem Maltsev_ |
